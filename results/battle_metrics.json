@@ -1,0 +1,72 @@
+{
+  "model_accuracy": 0.898,
+  "cv_accuracy_mean": 0.8984,
+  "cv_accuracy_std": 0.003929376540877704,
+  "cv_scores": [
+    0.901,
+    0.9,
+    0.898,
+    0.891,
+    0.902
+  ],
+  "total_pokemon": 898,
+  "total_legendary": 67,
+  "generations": 8,
+  "tournament_top_5": [
+    {
+      "name": "Genesmichomp",
+      "type_1": "Water",
+      "type_2": NaN,
+      "base_total": 711,
+      "is_legendary": true,
+      "wins": 99,
+      "battles": 99,
+      "win_rate": 1.0
+    },
+    {
+      "name": "Mageargolisk",
+      "type_1": "Dark",
+      "type_2": NaN,
+      "base_total": 651,
+      "is_legendary": true,
+      "wins": 97,
+      "battles": 99,
+      "win_rate": 0.9797979797979798
+    },
+    {
+      "name": "Kelde21",
+      "type_1": "Ghost",
+      "type_2": NaN,
+      "base_total": 730,
+      "is_legendary": true,
+      "wins": 96,
+      "battles": 99,
+      "win_rate": 0.9696969696969697
+    },
+    {
+      "name": "Hoopdana",
+      "type_1": "Steel",
+      "type_2": NaN,
+      "base_total": 670,
+      "is_legendary": true,
+      "wins": 95,
+      "battles": 99,
+      "win_rate": 0.9595959595959596
+    },
+    {
+      "name": "Arc49",
+      "type_1": "Dark",
+      "type_2": "Normal",
+      "base_total": 630,
+      "is_legendary": true,
+      "wins": 94,
+      "battles": 99,
+      "win_rate": 0.9494949494949495
+    }
+  ],
+  "avg_base_total": 428.8619153674833,
+  "strongest_pokemon": "Kelde21",
+  "strongest_bst": 730,
+  "fastest_pokemon": "Mageargolisk",
+  "fastest_speed": 172
+}
